@@ -17,4 +17,3 @@ Today I created a simple Smart Home Device Setup project using Java.
 ### Learning Outcome:
 Learned how constructors work and how to use `this()` to call one constructor from another.
 
-**Day 1 completed! 🚀**
